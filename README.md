@@ -1,6 +1,8 @@
-# Chatbot
+# 💬 Chatbot (Chatbot3IA) — três implementações evolutivas de chatbot: respostas predefinidas, ML local e APIs de IA
 
-### Chatbot · Flask · Machine Learning · OpenAI · Dialogflow · Engenharia de Software
+### Python · Flask · HTML · ChatterBot · OpenAI API · Dialogflow · Machine Learning · Engenharia de Software
+
+![python](https://img.shields.io/badge/python-Flask-4a5563) ![tipo](https://img.shields.io/badge/tipo-TCC%20p%C3%B3s%20FAMEESP-4a5563) ![licen%C3%A7a](https://img.shields.io/badge/licen%C3%A7a-n%C3%A3o%20definida-4a5563)
 
 ## Status
 
@@ -14,7 +16,7 @@ O objetivo é demonstrar, de forma prática, diferentes arquiteturas de constru�
 
 ---
 
-# Sobre o Projeto
+## Descrição / Contexto
 
 O repositório organiza três implementações independentes:
 
@@ -33,7 +35,7 @@ Cada versão representa um nível diferente de complexidade e capacidade de resp
 
 ---
 
-# Objetivo
+## 🎯 Objetivo
 
 Demonstrar diferentes estratégias para desenvolvimento de chatbots:
 
@@ -55,7 +57,7 @@ O projeto também permite comparar diferentes abordagens em relação a:
 
 ---
 
-# Chatbot 1 — Respostas Predefinidas
+## 🔬 Linha de Desenvolvimento — Chatbot 1: Respostas Predefinidas
 
 A primeira versão utiliza uma abordagem determinística.
 
@@ -73,7 +75,7 @@ Dicionário de respostas
 Resposta predefinida
 ```
 
-### Características
+#### Características
 
 - Não exige treinamento;
 - Não utiliza modelos complexos de IA;
@@ -81,13 +83,13 @@ Resposta predefinida
 - Indicado para conjuntos limitados de perguntas;
 - Fácil personalização.
 
-### Personalização
+#### Personalização
 
 As perguntas e respostas podem ser alteradas diretamente no dicionário utilizado pelo chatbot.
 
 ---
 
-# Chatbot 2 — Aprendizado de Máquina Local
+## Chatbot 2 — Aprendizado de Máquina Local
 
 A segunda versão adiciona uma camada de Machine Learning.
 
@@ -107,20 +109,20 @@ Predição
 Resposta
 ```
 
-### Características
+#### Características
 
 - Treinamento local;
 - Maior flexibilidade em relação à primeira versão;
 - Possibilidade de adaptação a novos exemplos;
 - Não depende de APIs externas para a inferência.
 
-### Personalização
+#### Personalização
 
 O conjunto de dados de treinamento pode ser atualizado e o modelo pode ser ajustado de acordo com o problema abordado.
 
 ---
 
-# Chatbot 3 — Integração com APIs Externas
+## Chatbot 3 — Integração com APIs Externas
 
 A terceira versão utiliza serviços externos de Inteligência Artificial.
 
@@ -145,7 +147,7 @@ Resposta
 Usuário
 ```
 
-### Características
+#### Características
 
 - Não exige treinamento local;
 - Utiliza modelos externos;
@@ -155,7 +157,7 @@ Usuário
 
 ---
 
-# Comparação das Versões
+## Comparação das Versões
 
 | Versão | Abordagem | Treinamento Local | API Externa | Complexidade |
 |---|---|---:|---:|---|
@@ -167,7 +169,7 @@ A evolução demonstra diferentes estratégias de implementação e os trade-off
 
 ---
 
-# Arquitetura
+## 🏗️ Arquitetura
 
 ```text
                          CHATBOT SYSTEM
@@ -187,7 +189,7 @@ A evolução demonstra diferentes estratégias de implementação e os trade-off
 
 ---
 
-# Fluxo Geral
+## ⚙️ Funcionamento — Fluxo Geral
 
 ```text
 Usuário
@@ -210,7 +212,204 @@ Interface
 
 ---
 
-# Estrutura do Projeto
+## 🧪 Aprendizados Arquiteturais
+
+A principal característica do projeto é demonstrar a evolução de complexidade:
+
+```text
+Respostas Determinísticas
+        ↓
+Machine Learning Local
+        ↓
+Modelos Externos de IA
+```
+
+Essa evolução evidencia diferentes decisões de engenharia relacionadas a:
+
+- Complexidade de implementação;
+- Necessidade de treinamento;
+- Dependência de infraestrutura externa;
+- Flexibilidade;
+- Capacidade computacional;
+- Manutenção.
+
+---
+
+## 🛠️ Tecnologias
+
+| Categoria | Tecnologias |
+|---|---|
+| Linguagem | Python |
+| Web Framework | Flask |
+| Machine Learning | Modelo local de ML |
+| IA Generativa | OpenAI GPT |
+| Conversational AI | Google Dialogflow |
+| Interface | HTML |
+| Arquitetura | Aplicações independentes por versão |
+
+---
+
+## 🖼️ Evidências
+
+<p align="center"><a href="Captura%20de%20tela%202025-03-18%20162326.png"><img src="Captura%20de%20tela%202025-03-18%20162326.png" width="640" alt="Captura de tela do chatbot"></a><br><sub>Captura de tela do chatbot (18/03/2025)</sub></p>
+
+---
+
+## 🎓 O que este projeto demonstra
+
+- Desenvolvimento de chatbots;
+- Python;
+- Flask;
+- Aplicações web;
+- Machine Learning;
+- Integração com APIs de IA;
+- OpenAI;
+- Dialogflow;
+- Comparação entre modelos locais e externos;
+- Evolução arquitetural;
+- Separação entre interface e lógica;
+- Experimentação com IA aplicada;
+- Engenharia de Software aplicada a sistemas conversacionais.
+
+---
+
+## 🚀 Aplicações — Casos de Uso
+
+#### Chatbots Determinísticos
+
+Soluções em que existe um conjunto controlado de perguntas e respostas.
+
+#### Chatbots com Machine Learning
+
+Aplicações que precisam de maior flexibilidade sem depender de APIs externas.
+
+#### Chatbots com LLMs
+
+Sistemas que utilizam modelos externos para obter respostas mais flexíveis e naturais.
+
+#### Base para Sistemas Conversacionais
+
+A arquitetura pode ser expandida para:
+
+- Assistentes virtuais;
+- Atendimento automatizado;
+- FAQ inteligente;
+- Agentes de IA;
+- Automação de processos.
+
+---
+
+## 🗺️ Roadmap
+
+**F1 — Chatbot 1: respostas predefinidas** ✅ Concluída — `chat.py` (Flask) com respostas no código.
+
+**F2 — Chatbot 2: aprendizado de máquina local** ✅ Concluída — `chatterbot.py` com ChatterBot e treino por corpus.
+
+**F3 — Chatbot 3: APIs externas de IA** ✅ Concluída — `chatapi.py` com OpenAI e Dialogflow (credenciais por configuração).
+
+**F4 — Evolução** ⏳ Planejada — itens de Próximos Passos (interface unificada, memória conversacional, RAG, comparação quantitativa entre as abordagens).
+
+---
+
+## 🔮 Próximos Passos — Melhorias Futuras
+
+- Interface unificada para as três versões;
+- Memória conversacional;
+- RAG;
+- Integração com bancos de dados;
+- Avaliação automática das respostas;
+- Histórico de conversas;
+- Multi-agent architecture;
+- APIs próprias;
+- Observabilidade;
+- Integração com novos LLMs;
+- Containerização;
+- Deploy em cloud;
+- Comparação quantitativa entre as abordagens;
+- Dashboard de métricas.
+
+---
+
+## ▶️ Como rodar localmente
+
+Com os arquivos atuais da raiz (não verificado nesta revisão): os três scripts usam `render_template("index.html")`, então o Flask espera a interface em `templates/index.html`.
+
+```bash
+python chat.py         # Chatbot 1
+python chatterbot.py   # Chatbot 2 (requer chatterbot)
+python chatapi.py      # Chatbot 3 (requer openai, requests e google-cloud-dialogflow + credenciais)
+```
+
+Comandos do layout por versão (referência):
+
+Cada chatbot possui seu próprio diretório e implementação.
+
+### Chatbot 1
+
+```bash
+cd chat1
+python chat1.py
+```
+
+### Chatbot 2
+
+```bash
+cd chat2
+python chat2.py
+```
+
+### Chatbot 3
+
+```bash
+cd chat3
+python chat3.py
+```
+
+A configuração específica de cada versão deve seguir os arquivos presentes em seu respectivo diretório.
+
+---
+
+## Configuração
+
+### Chatbot 1
+
+Nenhuma integração externa é necessária.
+
+As respostas podem ser personalizadas diretamente no código.
+
+### Chatbot 2
+
+É necessário configurar o conjunto de dados utilizado pelo modelo local e os parâmetros de treinamento conforme a implementação existente.
+
+### Chatbot 3
+
+É necessário configurar as credenciais das APIs utilizadas, como:
+
+```text
+OpenAI
+Dialogflow
+```
+
+> Nunca publique chaves de API ou credenciais diretamente no repositório.
+
+---
+
+## 📁 Estrutura do repositório
+
+Arquivos versionados atualmente (estrutura plana, na raiz):
+
+```text
+Chatbot3IA/
+├── chat.py         # Chatbot 1 — respostas predefinidas (Flask)
+├── chatterbot.py   # Chatbot 2 — ML local com ChatterBot (Flask)
+├── chatapi.py      # Chatbot 3 — OpenAI / Dialogflow (Flask); chaves são placeholders
+├── index.html · index2.html · index3.html   # interfaces HTML das versões
+├── chat.exe        # executável empacotado
+├── Captura de tela 2025-03-18 162326.png
+└── README.md
+```
+
+Organização por versão descrita no projeto (referência de layout; os scripts de cada versão estão hoje na raiz, conforme a árvore acima):
 
 ```text
 Chatbot/
@@ -235,7 +434,7 @@ Chatbot/
 
 ---
 
-# Chatbot 1
+## Chatbot 1
 
 Arquivo principal:
 
@@ -258,7 +457,7 @@ Responsabilidades:
 
 ---
 
-# Chatbot 2
+## Chatbot 2
 
 Arquivo principal:
 
@@ -281,7 +480,7 @@ Responsabilidades:
 
 ---
 
-# Chatbot 3
+## Chatbot 3
 
 Arquivo principal:
 
@@ -304,142 +503,7 @@ Responsabilidades:
 
 ---
 
-# Tecnologias
-
-| Categoria | Tecnologias |
-|---|---|
-| Linguagem | Python |
-| Web Framework | Flask |
-| Machine Learning | Modelo local de ML |
-| IA Generativa | OpenAI GPT |
-| Conversational AI | Google Dialogflow |
-| Interface | HTML |
-| Arquitetura | Aplicações independentes por versão |
-
----
-
-# Como Executar
-
-Cada chatbot possui seu próprio diretório e implementação.
-
-## Chatbot 1
-
-```bash
-cd chat1
-python chat1.py
-```
-
-## Chatbot 2
-
-```bash
-cd chat2
-python chat2.py
-```
-
-## Chatbot 3
-
-```bash
-cd chat3
-python chat3.py
-```
-
-A configuração específica de cada versão deve seguir os arquivos presentes em seu respectivo diretório.
-
----
-
-# Configuração
-
-## Chatbot 1
-
-Nenhuma integração externa é necessária.
-
-As respostas podem ser personalizadas diretamente no código.
-
-## Chatbot 2
-
-É necessário configurar o conjunto de dados utilizado pelo modelo local e os parâmetros de treinamento conforme a implementação existente.
-
-## Chatbot 3
-
-É necessário configurar as credenciais das APIs utilizadas, como:
-
-```text
-OpenAI
-Dialogflow
-```
-
-> Nunca publique chaves de API ou credenciais diretamente no repositório.
-
----
-
-# O que este projeto demonstra
-
-- Desenvolvimento de chatbots;
-- Python;
-- Flask;
-- Aplicações web;
-- Machine Learning;
-- Integração com APIs de IA;
-- OpenAI;
-- Dialogflow;
-- Comparação entre modelos locais e externos;
-- Evolução arquitetural;
-- Separação entre interface e lógica;
-- Experimentação com IA aplicada;
-- Engenharia de Software aplicada a sistemas conversacionais.
-
----
-
-# Casos de Uso
-
-### Chatbots Determinísticos
-
-Soluções em que existe um conjunto controlado de perguntas e respostas.
-
-### Chatbots com Machine Learning
-
-Aplicações que precisam de maior flexibilidade sem depender de APIs externas.
-
-### Chatbots com LLMs
-
-Sistemas que utilizam modelos externos para obter respostas mais flexíveis e naturais.
-
-### Base para Sistemas Conversacionais
-
-A arquitetura pode ser expandida para:
-
-- Assistentes virtuais;
-- Atendimento automatizado;
-- FAQ inteligente;
-- Agentes de IA;
-- Automação de processos.
-
----
-
-# Aprendizados Arquiteturais
-
-A principal característica do projeto é demonstrar a evolução de complexidade:
-
-```text
-Respostas Determinísticas
-        ↓
-Machine Learning Local
-        ↓
-Modelos Externos de IA
-```
-
-Essa evolução evidencia diferentes decisões de engenharia relacionadas a:
-
-- Complexidade de implementação;
-- Necessidade de treinamento;
-- Dependência de infraestrutura externa;
-- Flexibilidade;
-- Capacidade computacional;
-- Manutenção.
-
----
-
-# Limitações
+## ⚠️ Limitações
 
 - Cada versão possui capacidades e limitações próprias;
 - O chatbot baseado em respostas predefinidas depende do conjunto cadastrado;
@@ -450,26 +514,7 @@ Essa evolução evidencia diferentes decisões de engenharia relacionadas a:
 
 ---
 
-# Melhorias Futuras
-
-- Interface unificada para as três versões;
-- Memória conversacional;
-- RAG;
-- Integração com bancos de dados;
-- Avaliação automática das respostas;
-- Histórico de conversas;
-- Multi-agent architecture;
-- APIs próprias;
-- Observabilidade;
-- Integração com novos LLMs;
-- Containerização;
-- Deploy em cloud;
-- Comparação quantitativa entre as abordagens;
-- Dashboard de métricas.
-
----
-
-# Status Final
+## Status
 
 🟢 **Concluído**
 
@@ -488,7 +533,7 @@ O projeto permanece como uma demonstração prática da evolução de sistemas c
 
 ---
 
-# Contexto Acadêmico
+## Contexto / Observações — Contexto Acadêmico
 
 **TCC — Pós-Graduação em Engenharia de Software — FAMEESP**
 
@@ -496,7 +541,7 @@ O projeto foi desenvolvido no contexto acadêmico para demonstrar diferentes est
 
 ---
 
-# Contribuições
+## Contribuições
 
 Sugestões de melhorias, correções e novas ideias podem ser propostas por meio de:
 
@@ -505,10 +550,17 @@ Sugestões de melhorias, correções e novas ideias podem ser propostas por meio
 
 ---
 
-# Autor
+## 🤖 Autor
 
 **Yuri Fernando Dubbern**
 
-AI/ML Engineer · Generative AI · Machine Learning · Software Engineering · Intelligent Automation
+Engenharia Elétrica · Ciência da Computação · Inteligência Artificial ·
+Sistemas Embarcados · Projeto de Hardware · Pesquisa e Desenvolvimento
 
 [LinkedIn](https://www.linkedin.com/in/yuridubbern) · [GitHub](https://github.com/Yuri-Fernando) · [Lattes](http://lattes.cnpq.br/7151392692642166) · [Linktree](https://linktr.ee/yuri.f.dubbern)
+
+---
+
+## Licença
+
+Sem licença definida no repositório; todos os direitos reservados ao autor.
