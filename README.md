@@ -20,15 +20,9 @@ O objetivo é demonstrar, de forma prática, diferentes arquiteturas de constru�
 
 O repositório organiza três implementações independentes:
 
-```text
-Chatbot 1
-Respostas Predefinidas
-        ↓
-Chatbot 2
-Aprendizado de Máquina Local
-        ↓
-Chatbot 3
-Integração com APIs Externas
+```mermaid
+flowchart LR
+    c1["Chatbot 1<br/>Respostas predefinidas"] --> c2["Chatbot 2<br/>Aprendizado de máquina local"] --> c3["Chatbot 3<br/>Integração com APIs externas"]
 ```
 
 Cada versão representa um nível diferente de complexidade e capacidade de resposta.
@@ -63,16 +57,9 @@ A primeira versão utiliza uma abordagem determinística.
 
 As perguntas e respostas são armazenadas em um dicionário no código.
 
-```text
-Usuário
-   ↓
-Pergunta
-   ↓
-Flask
-   ↓
-Dicionário de respostas
-   ↓
-Resposta predefinida
+```mermaid
+flowchart LR
+    u["Usuário"] --> p["Pergunta"] --> f["Flask"] --> d["Dicionário de respostas"] --> r["Resposta predefinida"]
 ```
 
 #### Características
@@ -95,18 +82,15 @@ A segunda versão adiciona uma camada de Machine Learning.
 
 O chatbot utiliza um modelo treinado localmente a partir de um conjunto de dados.
 
-```text
-Dataset
-   ↓
-Treinamento
-   ↓
-Modelo ML
-   ↓
-Pergunta do usuário
-   ↓
-Predição
-   ↓
-Resposta
+```mermaid
+flowchart LR
+    subgraph treino["Treinamento"]
+        ds["Dataset"] --> tr["Treinamento"] --> mo["Modelo ML"]
+    end
+    subgraph uso["Uso"]
+        pq["Pergunta do usuário"] --> pr["Predição"] --> rs["Resposta"]
+    end
+    mo --> pr
 ```
 
 #### Características
@@ -133,18 +117,10 @@ Entre as integrações previstas no projeto estão:
 
 Fluxo:
 
-```text
-Usuário
-   ↓
-Flask
-   ↓
-API Externa
-   ↓
-Modelo de IA
-   ↓
-Resposta
-   ↓
-Usuário
+```mermaid
+flowchart LR
+    u["Usuário"] --> f["Flask"] --> api["API externa"] --> m["Modelo de IA"] --> r["Resposta"]
+    r --> u
 ```
 
 #### Características
@@ -171,43 +147,28 @@ A evolução demonstra diferentes estratégias de implementação e os trade-off
 
 ## 🏗️ Arquitetura
 
-```text
-                         CHATBOT SYSTEM
-                               │
-              ┌────────────────┼────────────────┐
-              ▼                ▼                ▼
-        ┌───────────┐    ┌───────────┐    ┌────────────┐
-        │ Chatbot 1 │    │ Chatbot 2 │    │ Chatbot 3  │
-        │   Fixed   │    │ Local ML  │    │ External   │
-        │ Responses │    │           │    │    APIs    │
-        └─────┬─────┘    └─────┬─────┘    └──────┬─────┘
-              │                │                  │
-              ▼                ▼                  ▼
-        Dictionary           ML Model       OpenAI /
-                                             Dialogflow
+```mermaid
+flowchart TB
+    sys["Chatbot System"]
+    sys --> c1["Chatbot 1<br/>Fixed Responses"] --> d["Dictionary"]
+    sys --> c2["Chatbot 2<br/>Local ML"] --> m["ML Model"]
+    sys --> c3["Chatbot 3<br/>External APIs"] --> api["OpenAI / Dialogflow"]
 ```
 
 ---
 
 ## ⚙️ Funcionamento — Fluxo Geral
 
-```text
-Usuário
-   ↓
-Interface Web
-   ↓
-Flask
-   ↓
-Versão selecionada
-   ├── Respostas predefinidas
-   ├── Modelo local
-   └── API externa
-   ↓
-Processamento
-   ↓
-Resposta
-   ↓
-Interface
+```mermaid
+flowchart TB
+    u["Usuário"] --> ui["Interface Web"] --> f["Flask"] --> v{"Versão selecionada"}
+    v --> r1["Respostas predefinidas"]
+    v --> r2["Modelo local"]
+    v --> r3["API externa"]
+    r1 --> p["Processamento"]
+    r2 --> p
+    r3 --> p
+    p --> r["Resposta"] --> it["Interface"]
 ```
 
 ---
@@ -251,7 +212,7 @@ Essa evolução evidencia diferentes decisões de engenharia relacionadas a:
 
 ## 🖼️ Evidências
 
-<p align="center"><a href="Captura%20de%20tela%202025-03-18%20162326.png"><img src="Captura%20de%20tela%202025-03-18%20162326.png" width="640" alt="Captura de tela do chatbot"></a><br><sub>Captura de tela do chatbot (18/03/2025)</sub></p>
+<p align="center"><a href="Captura%20de%20tela%202025-03-18%20162326.png"><img src="Captura%20de%20tela%202025-03-18%20162326.png" width="100%" alt="Captura de tela do chatbot"></a><br><sub>Captura de tela do chatbot (18/03/2025)</sub></p>
 
 ---
 
