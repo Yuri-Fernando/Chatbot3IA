@@ -177,12 +177,9 @@ flowchart TB
 
 A principal característica do projeto é demonstrar a evolução de complexidade:
 
-```text
-Respostas Determinísticas
-        ↓
-Machine Learning Local
-        ↓
-Modelos Externos de IA
+```mermaid
+flowchart LR
+    A["Respostas determinísticas"] --> B["Machine Learning local"] --> C["Modelos externos de IA"]
 ```
 
 Essa evolução evidencia diferentes decisões de engenharia relacionadas a:
