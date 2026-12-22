@@ -148,7 +148,7 @@ A evolução demonstra diferentes estratégias de implementação e os trade-off
 ## 🏗️ Arquitetura
 
 ```mermaid
-flowchart TB
+flowchart LR
     sys["Chatbot System"]
     sys --> c1["Chatbot 1<br/>Fixed Responses"] --> d["Dictionary"]
     sys --> c2["Chatbot 2<br/>Local ML"] --> m["ML Model"]
@@ -160,7 +160,7 @@ flowchart TB
 ## ⚙️ Funcionamento — Fluxo Geral
 
 ```mermaid
-flowchart TB
+flowchart LR
     u["Usuário"] --> ui["Interface Web"] --> f["Flask"] --> v{"Versão selecionada"}
     v --> r1["Respostas predefinidas"]
     v --> r2["Modelo local"]
@@ -354,41 +354,18 @@ Dialogflow
 
 ## 📁 Estrutura do repositório
 
-Arquivos versionados atualmente (estrutura plana, na raiz):
-
 ```text
 Chatbot3IA/
-├── chat.py         # Chatbot 1 — respostas predefinidas (Flask)
-├── chatterbot.py   # Chatbot 2 — ML local com ChatterBot (Flask)
-├── chatapi.py      # Chatbot 3 — OpenAI / Dialogflow (Flask); chaves são placeholders
-├── index.html · index2.html · index3.html   # interfaces HTML das versões
-├── chat.exe        # executável empacotado
-├── Captura de tela 2025-03-18 162326.png
-└── README.md
+├── chat.py                 # Chatbot 1 — respostas predefinidas (Flask)
+├── chatterbot.py           # Chatbot 2 — ML local com ChatterBot (Flask)
+├── chatapi.py              # Chatbot 3 — OpenAI / Dialogflow (Flask); chaves são placeholders
+├── index.html · index2.html · index3.html  # interfaces HTML das três versões
+├── chat.exe                # executável empacotado
+├── Captura de tela *.png   # captura da interface
+└── LICENSE · README.md
 ```
 
-Organização por versão descrita no projeto (referência de layout; os scripts de cada versão estão hoje na raiz, conforme a árvore acima):
-
-```text
-Chatbot/
-│
-├── chat1/
-│   ├── chat1.py
-│   └── templates/
-│       └── index1.html
-│
-├── chat2/
-│   ├── chat2.py
-│   └── templates/
-│       └── index2.html
-│
-├── chat3/
-│   ├── chat3.py
-│   └── templates/
-│       └── index3.html
-│
-└── README.md
-```
+Não há `.gitignore`: as chaves de OpenAI e Dialogflow no `chatapi.py` são placeholders; as reais ficam fora do repositório. A separação em `chat1/`, `chat2/` e `chat3/` com `templates/` próprios é a organização-alvo, ainda não aplicada.
 
 ---
 
