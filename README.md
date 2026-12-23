@@ -160,15 +160,20 @@ flowchart LR
 ## ⚙️ Funcionamento — Fluxo Geral
 
 ```mermaid
-flowchart LR
-    u["Usuário"] --> ui["Interface Web"] --> f["Flask"] --> v{"Versão selecionada"}
-    v --> r1["Respostas predefinidas"]
-    v --> r2["Modelo local"]
-    v --> r3["API externa"]
-    r1 --> p["Processamento"]
-    r2 --> p
-    r3 --> p
-    p --> r["Resposta"] --> it["Interface"]
+flowchart TB
+    subgraph R1["Entrada"]
+        direction LR
+        u["Usuário"] --> ui["Interface Web"] --> f["Flask"]
+    end
+    subgraph R2["Versão selecionada"]
+        direction LR
+        r1["Respostas predefinidas"] ~~~ r2["Modelo local"] ~~~ r3["API externa"]
+    end
+    subgraph R3["Saída"]
+        direction LR
+        p["Processamento"] --> r["Resposta"] --> it["Interface"]
+    end
+    R1 --> R2 --> R3
 ```
 
 ---
